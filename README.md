@@ -76,3 +76,14 @@ Run the container:
 
 &#x20;   docker run --rm logicveda-ticket-analysis
 
+## Project Overview
+
+This project focuses on analyzing support tickets to identify patterns,
+understand ticket trends, and generate useful insights.
+
+## Technologies Used
+
+- Python
+- SQL
+- Data Analysis
+- Git and GitHub
