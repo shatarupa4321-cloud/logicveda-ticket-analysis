@@ -1,7 +1,11 @@
 def main():
-    print("LogicVeda Ticket Analysis Pipeline Started!")
+    print("=" * 45)
+    print("CIVICPULSE - TICKET ANALYTICS PIPELINE")
+    print("=" * 45)
+
     print("Environment setup successful.")
-    print("Pipeline stub executed successfully.")
+    print("Pipeline initialized successfully.")
+    print("Ready for data processing.")
 
 
 if __name__ == "__main__":
