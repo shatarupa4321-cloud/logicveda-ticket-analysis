@@ -89,5 +89,4 @@ docker run --rm civicpulse
 ```
 
 ## Project Status
-
 Phase 1 – Data Foundation and Service Analytics.
