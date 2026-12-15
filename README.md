@@ -1,89 +1,92 @@
-\# LogicVeda Ticket Analysis
 
+# CivicPulse – Service Ticket Analytics
 
-
-A Python-based project for ticket analysis and pipeline development.
-
-
-
-\## Requirements
-
-\- Python 3.11 or higher
-
-\- Docker
-
-
-
-\## Setup
-
-
-
-Clone the repository:
-
-
-
-&#x20;   git clone https://github.com/shatarupa4321-cloud/logicveda-ticket-analysis.git
-
-
-
-Navigate to the project:
-
-
-
-&#x20;   cd logicveda-ticket-analysis
-
-
-
-Create virtual environment:
-
-
-
-&#x20;   py -3.12 -m venv .venv
-
-
-
-Activate environment:
-
-
-
-&#x20;   .venv\\Scripts\\activate
-
-
-
-\## Run Pipeline
-
-
-
-&#x20;   python pipeline.py
-
-
-
-\## Run with Docker
-
-
-
-Build the image:
-
-
-
-&#x20;   docker build -t logicveda-ticket-analysis .
-
-
-
-Run the container:
-
-
-
-&#x20;   docker run --rm logicveda-ticket-analysis
+A data analytics project developed for Tarang Broadband
+Private Limited (Simulated Client).
 
 ## Project Overview
 
-This project focuses on analyzing support tickets to identify patterns,
-understand ticket trends, and generate useful insights.
+CivicPulse focuses on analyzing customer service tickets,
+identifying recurring faults, and evaluating service
+resolution performance across different areas.
 
-## Technologies Used
+## Business Rules
 
-- Python
-- SQL
-- Data Analysis
+- A ticket is considered a repeat when the same customer
+  reports the same type of fault within 7 days.
+- First-time resolution is reported by area and month.
+- Customer waiting time is reported separately from
+  resolution time.
+
+## Technology Stack
+
+- Python 3.11+
+- Pandas
+- NumPy
+- Docker
 - Git and GitHub
+
+## Project Structure
+
+```text
+data/
+  raw/
+  processed/
+notebooks/
+src/
+tests/
+pipeline.py
+requirements.txt
+Dockerfile
+README.md
+```
+
+## Setup Instructions
+
+Clone the repository:
+
+```bash
+git clone https://github.com/shatarupa4321-cloud/logicveda-ticket-analysis.git
+cd logicveda-ticket-analysis
+```
+
+Create a virtual environment:
+
+```bash
+py -3.11 -m venv .venv
+```
+
+Activate on Windows:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the pipeline:
+
+```bash
+python pipeline.py
+```
+
+## Docker Setup
+
+Build the Docker image:
+
+```bash
+docker build -t civicpulse .
+```
+
+Run the container:
+
+```bash
+docker run --rm civicpulse
+```
+
+## Project Status
+Phase 1 – Data Foundation and Service Analytics.
