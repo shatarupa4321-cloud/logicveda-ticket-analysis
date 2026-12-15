@@ -57,11 +57,13 @@ def load_month(csv_file, month):
         conn.commit()
 
         cursor.execute(
-            "SELECT COUNT(*) FROM tickets WHERE source_month = %s",
-            (month,)
+          "SELECT COUNT(*) FROM tickets WHERE source_month = %s",
+          (month,)
         )
 
-        return cursor.fetchone()[0]
+        count = cursor.fetchone()[0]
+
+        return count
 
     except Exception:
         conn.rollback()
