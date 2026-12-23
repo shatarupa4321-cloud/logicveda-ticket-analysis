@@ -1,3 +1,6 @@
 pandas
 numpy
+streamlit
+plotly
 python-dotenv
+mysql-connector-python

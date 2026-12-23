@@ -41,5 +41,10 @@ def test_repeat_load():
     second_count = load_month(csv_file, month)
     second_records = get_ticket_records(month)
 
+    # Print row counts
+    print(f"First load: {first_count}")
+    print(f"Second load: {second_count}")
+
+    # Verify repeat loading
     assert first_count == second_count
     assert first_records == second_records
